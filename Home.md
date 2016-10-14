@@ -9,11 +9,11 @@
 <p>Picked up fairly quickly from the forums that naming variables is very important in the real world so that your code is easier to read. That seems to be in the back of my mind most of the time when writing code for these lessons. Making your code easy to read is something simple and it seems that if you don't do easy things like properly naming variables you could be in some trouble in the real world.</p>
 <p>First problem that caught me up for a bit was one that used the elsif techniques. Here is the question:</p> <p><em>According to this source, generations in America are defined by the following years:
 
-    <p>1923 - 1944: The Silent Generation</p>
-    <p>1945 - 1964: Baby Boomer Generation</p>
-    <p>1961 - 1981: Generation X</p>
-    <p>1975 - 1995: Generation Y - The Millennial</p>
-    <p>1995 - 2015: Generation Z</p>
+    <p>1923 - 1944: The Silent Generation
+    1945 - 1964: Baby Boomer Generation
+    1961 - 1981: Generation X
+    1975 - 1995: Generation Y - The Millennial
+    1995 - 2015: Generation Z</p>
 
 Write a program that asks a user for the year they were born and outputs the generation they belong to. Note that some of the generations overlap because their is no standard definition for the start and end of a generation. So if a user enters 1963, the program should say they are both a Baby Boomer and Generation X!</em></p>
 
